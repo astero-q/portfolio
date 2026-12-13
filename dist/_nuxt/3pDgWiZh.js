@@ -1,0 +1,1 @@
+import{S as e,Zt as t,bn as n,dn as r,en as i,jt as a}from"#entry";import o from"./DkSPlIKw.js";var s={__name:`ProseTip`,setup(s){return(s,c)=>(t(),a(o,{color:`air-primary-success`,icon:n(e).tip},{default:r(()=>[i(s.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};
