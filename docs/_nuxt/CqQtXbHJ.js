@@ -1,0 +1,1 @@
+import{S as e,Zt as t,bn as n,dn as r,en as i,jt as a}from"#entry";import o from"./DkSPlIKw.js";var s={__name:`ProseCaution`,setup(s){return(s,c)=>(t(),a(o,{color:`air-secondary-alert`,icon:n(e).caution},{default:r(()=>[i(s.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};
