@@ -1,0 +1,1 @@
+import{F as e,K as t,jt as n}from"./useApi-BPuI6ZR9-CmyvDBdw.js";import{t as r}from"./ProjectCatalog-RHmQz9VG.js";var i=t({__name:`favorites`,setup(t){return(t,i)=>(n(),e(r,{"only-favorites":``}))}});export{i as default};

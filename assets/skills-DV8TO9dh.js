@@ -1,0 +1,1 @@
+import{F as e,K as t,jt as n}from"./useApi-BPuI6ZR9-CmyvDBdw.js";import{t as r}from"./SkillsCatalog-DGQbocsN.js";var i=t({__name:`skills`,setup(t){return(t,i)=>(n(),e(r))}});export{i as default};
