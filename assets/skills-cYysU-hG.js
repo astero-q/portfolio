@@ -1,0 +1,1 @@
+import{F as e,Gn as t,K as n,jt as r}from"./useApi-BPuI6ZR9-CmyvDBdw.js";import{t as i}from"./index-Dqm8eIJG.js";import{t as a}from"./SkillsCatalog-DeMKXlx2.js";var o=n({__name:`skills`,setup(n){return(n,o)=>(r(),e(a,{manage:t(i)},null,8,[`manage`]))}});export{o as default};
