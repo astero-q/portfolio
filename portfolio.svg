@@ -1,0 +1,5 @@
+<svg id="logo" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <path fill="#1164eb" d="M2 25 20 15l18 10v3q0 1-2 2L22 38q-2 1-4 0L4 30q-2-1-2-2z"/>
+  <path fill="#1e99ff" d="M2 17 20 7l18 10v3q0 1-2 2L22 30q-2 1-4 0L4 22q-2-1-2-2z"/>
+  <path fill="#42caff" d="M4 10 18 2q2-1 4 0l14 8q4 2 0 4l-14 8q-2 1-4 0L4 14q-4-2 0-4"/>
+</svg>

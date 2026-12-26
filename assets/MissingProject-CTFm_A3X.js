@@ -1,0 +1,1 @@
+import{L as e,P as t,W as n,jt as r}from"./useApi-BPuI6ZR9-CmyvDBdw.js";import{t as i}from"./Button-BMv5wIGN.js";import{t as a}from"./_plugin-vue_export-helper-BDNMzG2s.js";var o={},s={class:`empty`};function c(a,o){let c=i;return r(),e(`div`,s,[o[0]||=t(`h1`,null,`Страница не найдена`,-1),n(c,{to:`/`,label:`К проектам`})])}var l=a(o,[[`render`,c]]);export{l as t};

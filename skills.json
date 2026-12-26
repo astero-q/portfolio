@@ -1,0 +1,45 @@
+[
+  {
+    "id": "demo-1",
+    "title": "CRM и автоматизация",
+    "description": "Настройка воронок, правил обработки заявок и интеграций CRM.",
+    "works": [
+      "crm",
+      "chat",
+      "demo-requests"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "demo-2",
+    "title": "Аналитика и отчётность",
+    "description": "Подготовка показателей и интерактивных отчётов для команд.",
+    "works": [
+      "analytics",
+      "demo-requests"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "demo-4",
+    "title": "Веб-интерфейсы",
+    "description": "Разработка интерфейсов, каталогов и форм бронирования.",
+    "works": [
+      "store",
+      "calendar",
+      "demo-stock"
+    ],
+    "revision": 1
+  },
+  {
+    "id": "demo-3",
+    "title": "Интеграции",
+    "description": "Обмен данными между CRM, учётными системами и веб-сервисами.",
+    "works": [
+      "cloud",
+      "store",
+      "demo-stock"
+    ],
+    "revision": 1
+  }
+]
