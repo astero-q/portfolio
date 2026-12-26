@@ -1,0 +1,1 @@
+import{Gn as e,I as t,K as n,L as r,g as i,jt as a}from"./useApi-BPuI6ZR9-CmyvDBdw.js";import{a as o}from"./index-Dui3mSgM.js";var s={key:0,class:`empty`},c=n({__name:`index`,setup(n){let c=o.value[0];return c&&i().replace(`/projects/`+c.id),(n,i)=>e(c)?t(``,!0):(a(),r(`p`,s,`Работ пока нет`))}});export{c as default};
